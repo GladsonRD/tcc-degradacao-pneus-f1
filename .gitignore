@@ -1,0 +1,23 @@
+# Credenciais (o .env.example continua versionado)
+.env
+!.env.example
+
+# Resultados gerados (a pasta fica versionada, o conteudo nao)
+resultados/*
+!resultados/.gitkeep
+
+# Execucao local, sem Docker (padroes do main.py)
+data/
+cache_f1/
+saida_tcc_v3/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store

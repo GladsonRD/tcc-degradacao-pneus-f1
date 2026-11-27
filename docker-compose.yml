@@ -1,0 +1,15 @@
+services:
+  tcc:
+    build: .
+    image: tcc-glagla:latest
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      # Cache do FastF1 e token de login: volume gerenciado pelo Docker.
+      - cache:/cache
+      # Resultados: pasta do projeto, para abrir direto no seu computador.
+      - ./resultados:/resultados
+
+volumes:
+  cache:
